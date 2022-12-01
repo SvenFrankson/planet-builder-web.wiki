@@ -2,8 +2,7 @@ Welcome to the planet-builder-web wiki!
 
 ##Animation Factory
 
-`
-class AnimationFactory {
+`class AnimationFactory {
 
     public static CreateNumber(
         owner: any,
@@ -66,5 +65,4 @@ class AnimationFactory {
             globalMain.addUpdateCallback(animationCB);
         }
     }
-}
-`
+}`
